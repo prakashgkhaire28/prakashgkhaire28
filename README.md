@@ -2,17 +2,52 @@
 
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Prakaash Khaire — Product Owner | Business Analyst | Digital Transformation &amp; AI Strategy Consultant" />
+<img src="./assets/banner.svg" width="100%" alt=""/>
+
+<h1>Prakaash Khaire</h1>
+
+<h3>Product Owner | Business Analyst | Digital Transformation &amp; AI Strategy Consultant</h3>
 
 <p>
-  <a href="https://linkedin.com/in/prakaashkhaire">LinkedIn</a>
+  <b>Enterprise Transformation</b>
   &nbsp;·&nbsp;
-  <a href="mailto:prakaash.khaire@hotmail.com">Email</a>
+  <b>AI &amp; Engineering Systems</b>
   &nbsp;·&nbsp;
-  Norwich, United Kingdom
+  <b>Operational Governance</b>
 </p>
 
+<p>
+  Norwich, United Kingdom · 17+ years of professional experience
+</p>
+
+<a href="https://linkedin.com/in/prakaashkhaire">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-2F5D50?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:prakaash.khaire@hotmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-47866B?style=flat-square&logo=maildotru&logoColor=white" alt="Email"/>
+</a>
+
 </div>
+
+---
+
+<div align="center">
+
+<a href="#about-me">About</a>
+&nbsp;·&nbsp;
+<a href="#core-competencies">Competencies</a>
+&nbsp;·&nbsp;
+<a href="#enterprise-platform-portfolio">Portfolio</a>
+&nbsp;·&nbsp;
+<a href="#delivery-approach">Approach</a>
+&nbsp;·&nbsp;
+<a href="#technology-ecosystem">Technology</a>
+&nbsp;·&nbsp;
+<a href="#education--certifications">Qualifications</a>
+
+</div>
+
+---
 
 ## About Me
 
