@@ -1,0 +1,229 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200"
+     height="182"
+     viewBox="0 0 1200 182"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">Education and Professional Certifications</title>
+
+  <desc id="desc">
+    Ph.D. in Cloud Computing, 2021.
+    Professional Scrum Product Owner I.
+    Professional Scrum Product Owner AI Essentials.
+    Certified Scrum Master.
+  </desc>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+
+    <!-- ==================================== -->
+    <!-- Ph.D. in Cloud Computing            -->
+    <!-- ==================================== -->
+
+    <g transform="translate(12 8)">
+
+      <rect width="282"
+            height="166"
+            rx="15"
+            fill="#F4F9F0"
+            stroke="#B6CDAE"/>
+
+      <rect x="109" y="13"
+            width="64" height="64"
+            rx="14" fill="#2F5D50"/>
+
+      <!-- Graduation icon -->
+      <g transform="translate(123 29)"
+         fill="none"
+         stroke="#FFFFFF"
+         stroke-width="2"
+         stroke-linejoin="round"
+         stroke-linecap="round">
+
+        <path d="M18 1 35 10 18 19 1 10z"/>
+        <path d="M7 13v11c8 7 15 7 22 0V13"/>
+        <path d="M35 10v15"/>
+
+      </g>
+
+      <text x="141" y="102"
+            font-size="22" font-weight="700"
+            text-anchor="middle" fill="#203D29">
+        Ph.D.
+      </text>
+
+      <text x="141" y="124"
+            font-size="14" font-weight="600"
+            text-anchor="middle" fill="#416344">
+        Cloud Computing
+      </text>
+
+      <text x="141" y="146"
+            font-size="13"
+            text-anchor="middle" fill="#57606A">
+        2021
+      </text>
+
+    </g>
+
+    <!-- ==================================== -->
+    <!-- PSPO I                               -->
+    <!-- ==================================== -->
+
+    <g transform="translate(310 8)">
+
+      <rect width="282"
+            height="166"
+            rx="15"
+            fill="#F4F9F0"
+            stroke="#B6CDAE"/>
+
+      <rect x="109" y="13"
+            width="64" height="64"
+            rx="14" fill="#0078D7"/>
+
+      <!-- Professional qualification icon -->
+      <g transform="translate(124 25)"
+         fill="none"
+         stroke="#FFFFFF"
+         stroke-width="2"
+         stroke-linejoin="round">
+
+        <circle cx="17" cy="14" r="12"/>
+        <path d="M10 25 7 39l10-5 10 5-3-14"/>
+        <path d="M12 14l4 4 7-8"/>
+
+      </g>
+
+      <text x="141" y="102"
+            font-size="22" font-weight="700"
+            text-anchor="middle" fill="#203D29">
+        PSPO I
+      </text>
+
+      <text x="141" y="124"
+            font-size="13" font-weight="600"
+            text-anchor="middle" fill="#416344">
+        Professional Scrum Product Owner
+      </text>
+
+      <text x="141" y="146"
+            font-size="13"
+            text-anchor="middle" fill="#57606A">
+        Scrum.org
+      </text>
+
+    </g>
+
+    <!-- ==================================== -->
+    <!-- PSPO AI ESSENTIALS                   -->
+    <!-- ==================================== -->
+
+    <g transform="translate(608 8)">
+
+      <rect width="282"
+            height="166"
+            rx="15"
+            fill="#F4F9F0"
+            stroke="#B6CDAE"/>
+
+      <rect x="109" y="13"
+            width="64" height="64"
+            rx="14" fill="#56866B"/>
+
+      <!-- AI processor icon -->
+      <g transform="translate(123 28)"
+         fill="none"
+         stroke="#FFFFFF"
+         stroke-width="2"
+         stroke-linecap="round">
+
+        <rect x="7" y="5"
+              width="22" height="24" rx="3"/>
+
+        <rect x="14" y="12"
+              width="8" height="10" rx="1"/>
+
+        <path d="M1 10h6M1 17h6M1 24h6"/>
+        <path d="M29 10h6M29 17h6M29 24h6"/>
+        <path d="M13 0v5M23 0v5"/>
+        <path d="M13 29v5M23 29v5"/>
+
+      </g>
+
+      <text x="141" y="102"
+            font-size="22" font-weight="700"
+            text-anchor="middle" fill="#203D29">
+        PSPO AIE
+      </text>
+
+      <text x="141" y="124"
+            font-size="14" font-weight="600"
+            text-anchor="middle" fill="#416344">
+        Product Owner – AI Essentials
+      </text>
+
+      <text x="141" y="146"
+            font-size="13"
+            text-anchor="middle" fill="#57606A">
+        Scrum.org
+      </text>
+
+    </g>
+
+    <!-- ==================================== -->
+    <!-- CERTIFIED SCRUM MASTER               -->
+    <!-- ==================================== -->
+
+    <g transform="translate(906 8)">
+
+      <rect width="282"
+            height="166"
+            rx="15"
+            fill="#F4F9F0"
+            stroke="#B6CDAE"/>
+
+      <rect x="109" y="13"
+            width="64" height="64"
+            rx="14" fill="#286C92"/>
+
+      <!-- Certification shield -->
+      <g transform="translate(125 26)"
+         fill="none"
+         stroke="#FFFFFF"
+         stroke-width="2"
+         stroke-linejoin="round"
+         stroke-linecap="round">
+
+        <path d="M16 1 30 7v12
+                 c0 9-8 14-14 18
+                 C10 33 2 28 2 19V7z"/>
+
+        <path d="M10 17l5 5 9-11"/>
+
+      </g>
+
+      <text x="141" y="102"
+            font-size="22" font-weight="700"
+            text-anchor="middle" fill="#203D29">
+        CSM
+      </text>
+
+      <text x="141" y="124"
+            font-size="14" font-weight="600"
+            text-anchor="middle" fill="#416344">
+        Certified Scrum Master
+      </text>
+
+      <text x="141" y="146"
+            font-size="13"
+            text-anchor="middle" fill="#57606A">
+        Scrum Alliance
+      </text>
+
+    </g>
+
+  </g>
+
+</svg>
