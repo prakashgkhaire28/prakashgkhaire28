@@ -82,10 +82,16 @@ Engineering requirements, digital workflows and functional modules for fire wate
 
 ## Technology Ecosystem
 
-**Product & analysis:** Azure DevOps, Jira, Confluence, Miro, SQL, Excel, Power BI.
+<div align="center">
 
-**Technical:** Python, FastAPI, React, TypeScript, PostgreSQL, Azure, Docker, Git and GitHub.
+<img src="./assets/technology-ecosystem.svg" width="100%" alt="Product and analysis: Azure DevOps, Jira, Confluence, Miro, SQL, Excel, Power BI. Technical: Python, FastAPI, React, TypeScript, PostgreSQL, Azure, Docker, Git and GitHub." />
+
+</div>
 
 ## Education & Certifications
 
-Ph.D. in Cloud Computing (2021) · Professional Scrum Product Owner I (PSPO I) · Professional Scrum Product Owner – AI Essentials (PSPO AIE) · Certified Scrum Master (CSM).
+<div align="center">
+
+<img src="./assets/professional-certifications.svg" width="100%" alt="Ph.D. in Cloud Computing (2021), Professional Scrum Product Owner I (PSPO I), Professional Scrum Product Owner AI Essentials (PSPO AIE), Certified Scrum Master (CSM)." />
+
+</div>
