@@ -1,1 +1,28 @@
-<img src="./assets/banner.svg" width="100%" alt="Prakaash Khaire — Product Owner, Business Analyst, Digital Transformation &amp; AI Strategy Consultant" />
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200"
+     height="12"
+     viewBox="0 0 1200 12"
+     role="img"
+     aria-label="Professional green accent strip">
+
+  <defs>
+    <clipPath id="rounded">
+      <rect width="1200" height="12" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#rounded)">
+    <rect x="0" y="0" width="330" height="12"
+          fill="#2F5D50"/>
+
+    <rect x="330" y="0" width="240" height="12"
+          fill="#7FB77E"/>
+
+    <rect x="570" y="0" width="270" height="12"
+          fill="#A8D5BA"/>
+
+    <rect x="840" y="0" width="360" height="12"
+          fill="#DDEFD8"/>
+  </g>
+
+</svg>
