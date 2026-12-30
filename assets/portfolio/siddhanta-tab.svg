@@ -1,0 +1,67 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="360" height="106"
+     viewBox="0 0 360 106"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">Siddhanta AI</title>
+  <desc id="desc">Governed agentic AI. AI innovation.</desc>
+
+  <!-- Rounded pista-green card -->
+  <rect x="1" y="1" width="358" height="96"
+        rx="15" fill="#F0F7EA"
+        stroke="#B6CDAE" stroke-width="1.5"/>
+
+  <!-- Left accent -->
+  <rect x="1" y="19" width="5" height="60"
+        rx="2.5" fill="#7FB77E"/>
+
+  <!-- Icon background -->
+  <rect x="17" y="23" width="51" height="51"
+        rx="13" fill="#D0E6C8"/>
+
+  <!-- AI processor icon -->
+  <g transform="translate(30 35) scale(1.04)"
+     fill="none"
+     stroke="#2F5D50"
+     stroke-width="1.65"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <rect x="6" y="5" width="12" height="14" rx="2"/>
+    <rect x="10" y="9" width="4" height="6" rx="1"/>
+
+    <path d="M2 8h4 M2 12h4 M2 16h4"/>
+    <path d="M18 8h4 M18 12h4 M18 16h4"/>
+    <path d="M9 2v3 M15 2v3"/>
+    <path d="M9 19v3 M15 19v3"/>
+
+  </g>
+
+  <!-- Card typography -->
+  <g font-family="Segoe UI, Arial, sans-serif">
+
+    <text x="82" y="29"
+          font-size="11" font-weight="600"
+          fill="#416344">AI innovation</text>
+
+    <text x="82" y="51"
+          font-size="19" font-weight="700"
+          fill="#203D29">Siddhanta AI</text>
+
+    <text x="82" y="71"
+          font-size="12.5"
+          fill="#416344">Governed agentic AI</text>
+
+  </g>
+
+  <!-- Navigation arrow -->
+  <path d="M329 44l7 6-7 6"
+        fill="none"
+        stroke="#2F5D50"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+</svg>
