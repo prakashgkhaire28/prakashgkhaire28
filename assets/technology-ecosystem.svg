@@ -1,0 +1,295 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200"
+     height="280"
+     viewBox="0 0 1200 280"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">Technology Ecosystem</title>
+
+  <desc id="desc">
+    Product and analysis: Azure DevOps, Jira, Confluence,
+    Miro, SQL, Excel and Power BI.
+    Technical: Python, FastAPI, React, TypeScript,
+    PostgreSQL, Azure, Docker, Git and GitHub.
+  </desc>
+
+  <defs>
+
+    <g id="branch" fill="none" stroke="#FFFFFF"
+       stroke-width="1.8" stroke-linecap="round">
+      <circle cx="5" cy="4" r="3"/>
+      <circle cx="5" cy="20" r="3"/>
+      <circle cx="19" cy="7" r="3"/>
+      <path d="M5 7v10M19 10c0 8-14 1-14 7"/>
+    </g>
+
+    <g id="layers" fill="none" stroke="#FFFFFF"
+       stroke-width="1.8" stroke-linejoin="round">
+      <path d="M12 2 22 7 12 12 2 7z"/>
+      <path d="M2 12l10 5 10-5"/>
+      <path d="M2 17l10 5 10-5"/>
+    </g>
+
+    <g id="book" fill="none" stroke="#FFFFFF"
+       stroke-width="1.8" stroke-linejoin="round">
+      <path d="M12 5C8 2 4 2 2 3v17c4-1 7 0 10 2z"/>
+      <path d="M12 5c4-3 8-3 10-2v17c-4-1-7 0-10 2z"/>
+    </g>
+
+    <g id="workflow" fill="none" stroke="#FFFFFF"
+       stroke-width="1.8" stroke-linejoin="round">
+      <rect x="2" y="2" width="7" height="7" rx="1"/>
+      <rect x="15" y="15" width="7" height="7" rx="1"/>
+      <path d="M5.5 9v9.5H15M12 5.5h10V12"/>
+    </g>
+
+    <g id="database" fill="none" stroke="#FFFFFF"
+       stroke-width="1.8">
+      <ellipse cx="12" cy="5" rx="9" ry="3"/>
+      <path d="M3 5v14c0 4 18 4 18 0V5"/>
+      <path d="M3 12c0 4 18 4 18 0"/>
+    </g>
+
+    <g id="spreadsheet" fill="none" stroke="#FFFFFF"
+       stroke-width="1.8">
+      <rect x="3" y="2" width="18" height="20" rx="2"/>
+      <path d="M3 9h18M3 15h18M10 9v13M16 9v13"/>
+    </g>
+
+    <g id="chart" fill="none" stroke="#FFFFFF"
+       stroke-width="1.8" stroke-linejoin="round">
+      <path d="M2 22h20"/>
+      <rect x="4" y="12" width="4" height="10" rx="1"/>
+      <rect x="10" y="7" width="4" height="15" rx="1"/>
+      <rect x="16" y="2" width="4" height="20" rx="1"/>
+    </g>
+
+    <g id="code" fill="none" stroke="#FFFFFF"
+       stroke-width="2" stroke-linecap="round"
+       stroke-linejoin="round">
+      <path d="M8 6l-6 6 6 6"/>
+      <path d="M16 6l6 6-6 6"/>
+      <path d="M14 3l-4 18"/>
+    </g>
+
+    <g id="bolt" fill="none" stroke="#FFFFFF"
+       stroke-width="1.8" stroke-linejoin="round">
+      <path d="M14 1 3 14h8l-1 9 11-13h-8z"/>
+    </g>
+
+    <g id="atom" fill="none" stroke="#FFFFFF"
+       stroke-width="1.4">
+      <ellipse cx="12" cy="12" rx="11" ry="4"/>
+      <ellipse cx="12" cy="12" rx="11" ry="4"
+               transform="rotate(60 12 12)"/>
+      <ellipse cx="12" cy="12" rx="11" ry="4"
+               transform="rotate(120 12 12)"/>
+      <circle cx="12" cy="12" r="2" fill="#FFFFFF"/>
+    </g>
+
+    <g id="cloud" fill="none" stroke="#FFFFFF"
+       stroke-width="1.8" stroke-linejoin="round">
+      <path d="M5 20a5 5 0 0 1-1-10
+               8 8 0 0 1 15-2
+               6 6 0 0 1-1 12z"/>
+    </g>
+
+    <g id="container" fill="none" stroke="#FFFFFF"
+       stroke-width="1.8">
+      <rect x="2" y="5" width="20" height="14" rx="2"/>
+      <path d="M7 5v14M12 5v14M17 5v14"/>
+    </g>
+
+  </defs>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+
+    <!-- Product and business analysis -->
+    <text x="12" y="23"
+          font-size="18"
+          font-weight="600"
+          fill="#2F5D50">
+      Product &amp; Business Analysis
+    </text>
+
+    <!-- Azure DevOps -->
+    <g transform="translate(32 42)">
+      <rect width="58" height="58" rx="12" fill="#0078D7"/>
+      <use href="#branch" transform="translate(17 17)"/>
+      <text x="29" y="79" font-size="15"
+            text-anchor="middle" fill="#374151">
+        Azure DevOps
+      </text>
+    </g>
+
+    <!-- Jira -->
+    <g transform="translate(198 42)">
+      <rect width="58" height="58" rx="12" fill="#0052CC"/>
+      <use href="#layers" transform="translate(17 17)"/>
+      <text x="29" y="79" font-size="15"
+            text-anchor="middle" fill="#374151">
+        Jira
+      </text>
+    </g>
+
+    <!-- Confluence -->
+    <g transform="translate(364 42)">
+      <rect width="58" height="58" rx="12" fill="#1868DB"/>
+      <use href="#book" transform="translate(17 17)"/>
+      <text x="29" y="79" font-size="15"
+            text-anchor="middle" fill="#374151">
+        Confluence
+      </text>
+    </g>
+
+    <!-- Miro -->
+    <g transform="translate(530 42)">
+      <rect width="58" height="58" rx="12" fill="#AD8900"/>
+      <use href="#workflow" transform="translate(17 17)"/>
+      <text x="29" y="79" font-size="15"
+            text-anchor="middle" fill="#374151">
+        Miro
+      </text>
+    </g>
+
+    <!-- SQL -->
+    <g transform="translate(696 42)">
+      <rect width="58" height="58" rx="12" fill="#336791"/>
+      <use href="#database" transform="translate(17 17)"/>
+      <text x="29" y="79" font-size="15"
+            text-anchor="middle" fill="#374151">
+        SQL
+      </text>
+    </g>
+
+    <!-- Microsoft Excel -->
+    <g transform="translate(862 42)">
+      <rect width="58" height="58" rx="12" fill="#217346"/>
+      <use href="#spreadsheet" transform="translate(17 17)"/>
+      <text x="29" y="79" font-size="15"
+            text-anchor="middle" fill="#374151">
+        Excel
+      </text>
+    </g>
+
+    <!-- Power BI -->
+    <g transform="translate(1028 42)">
+      <rect width="58" height="58" rx="12" fill="#AE8B00"/>
+      <use href="#chart" transform="translate(17 17)"/>
+      <text x="29" y="79" font-size="15"
+            text-anchor="middle" fill="#374151">
+        Power BI
+      </text>
+    </g>
+
+    <!-- Divider -->
+    <path d="M12 143H1188"
+          stroke="#B6CDAE"
+          stroke-width="1"/>
+
+    <text x="12" y="174"
+          font-size="18"
+          font-weight="600"
+          fill="#2F5D50">
+      Technical Ecosystem
+    </text>
+
+    <!-- Python -->
+    <g transform="translate(25 190)">
+      <rect width="58" height="58" rx="12" fill="#3776AB"/>
+      <use href="#code" transform="translate(17 17)"/>
+      <text x="29" y="79" font-size="14"
+            text-anchor="middle" fill="#374151">
+        Python
+      </text>
+    </g>
+
+    <!-- FastAPI -->
+    <g transform="translate(157 190)">
+      <rect width="58" height="58" rx="12" fill="#009688"/>
+      <use href="#bolt" transform="translate(17 17)"/>
+      <text x="29" y="79" font-size="14"
+            text-anchor="middle" fill="#374151">
+        FastAPI
+      </text>
+    </g>
+
+    <!-- React -->
+    <g transform="translate(289 190)">
+      <rect width="58" height="58" rx="12" fill="#147C9A"/>
+      <use href="#atom" transform="translate(17 17)"/>
+      <text x="29" y="79" font-size="14"
+            text-anchor="middle" fill="#374151">
+        React
+      </text>
+    </g>
+
+    <!-- TypeScript -->
+    <g transform="translate(421 190)">
+      <rect width="58" height="58" rx="12" fill="#3178C6"/>
+      <text x="29" y="37" font-size="23"
+            font-weight="700"
+            text-anchor="middle" fill="#FFFFFF">
+        TS
+      </text>
+      <text x="29" y="79" font-size="14"
+            text-anchor="middle" fill="#374151">
+        TypeScript
+      </text>
+    </g>
+
+    <!-- PostgreSQL -->
+    <g transform="translate(553 190)">
+      <rect width="58" height="58" rx="12" fill="#336791"/>
+      <use href="#database" transform="translate(17 17)"/>
+      <text x="29" y="79" font-size="14"
+            text-anchor="middle" fill="#374151">
+        PostgreSQL
+      </text>
+    </g>
+
+    <!-- Azure -->
+    <g transform="translate(685 190)">
+      <rect width="58" height="58" rx="12" fill="#0078D7"/>
+      <use href="#cloud" transform="translate(17 17)"/>
+      <text x="29" y="79" font-size="14"
+            text-anchor="middle" fill="#374151">
+        Azure
+      </text>
+    </g>
+
+    <!-- Docker -->
+    <g transform="translate(817 190)">
+      <rect width="58" height="58" rx="12" fill="#2496ED"/>
+      <use href="#container" transform="translate(17 17)"/>
+      <text x="29" y="79" font-size="14"
+            text-anchor="middle" fill="#374151">
+        Docker
+      </text>
+    </g>
+
+    <!-- Git -->
+    <g transform="translate(949 190)">
+      <rect width="58" height="58" rx="12" fill="#F05032"/>
+      <use href="#branch" transform="translate(17 17)"/>
+      <text x="29" y="79" font-size="14"
+            text-anchor="middle" fill="#374151">
+        Git
+      </text>
+    </g>
+
+    <!-- GitHub -->
+    <g transform="translate(1081 190)">
+      <rect width="58" height="58" rx="12" fill="#24292F"/>
+      <use href="#code" transform="translate(17 17)"/>
+      <text x="29" y="79" font-size="14"
+            text-anchor="middle" fill="#374151">
+        GitHub
+      </text>
+    </g>
+
+  </g>
+
+</svg>
