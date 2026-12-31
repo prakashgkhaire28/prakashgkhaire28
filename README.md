@@ -36,24 +36,6 @@
 
 ---
 
-<div align="center">
-
-<a href="#about-me">👤 About</a>
-&nbsp;·&nbsp;
-<a href="#core-competencies">🧩 Competencies</a>
-&nbsp;·&nbsp;
-<a href="#featured-portfolio">📂 Portfolio</a>
-&nbsp;·&nbsp;
-<a href="#delivery-approach">🔗 Approach</a>
-&nbsp;·&nbsp;
-<a href="#technology-ecosystem">⚙️ Technology</a>
-&nbsp;·&nbsp;
-<a href="#education--certifications">🎓 Qualifications</a>
-
-</div>
-
----
-
 ## About Me
 
 I am a Product Owner and Business Analyst with **17+ years of professional experience** across enterprise software consulting, technology, operations and academia. I translate complex business needs into practical digital solutions through discovery, requirements, product delivery and continuous improvement. My experience includes enterprise SaaS, Environment, Health & Safety (EHS), Permit to Work (PTW/ePTW), risk and compliance, and engineering workflows, with a growing focus on governed agentic AI.
