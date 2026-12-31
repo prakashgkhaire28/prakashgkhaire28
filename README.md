@@ -1,6 +1,6 @@
 
 
-<!-- Prakaash Khaire — Compact GitHub Profile V3.1 -->
+<!-- Prakaash Khaire — Compact GitHub Profile V3.2 -->
 
 <div align="center">
 
@@ -8,26 +8,29 @@
 
 <h1>Prakaash Khaire</h1>
 
-<h3>
-Product Owner | Business Analyst<br/>
-Digital Transformation &amp; AI Strategy Consultant
-</h3>
-
-<p>
-<img src="https://img.shields.io/badge/Enterprise_Transformation-DDEFD8?style=flat-square&labelColor=DDEFD8&color=DDEFD8" alt="Enterprise Transformation"/>
-<img src="https://img.shields.io/badge/AI_%26_Engineering_Systems-DDEFD8?style=flat-square&labelColor=DDEFD8&color=DDEFD8" alt="AI & Engineering Systems"/>
-<img src="https://img.shields.io/badge/Operational_Governance-DDEFD8?style=flat-square&labelColor=DDEFD8&color=DDEFD8" alt="Operational Governance"/>
-</p>
-
-<p>
-📍 Norwich, United Kingdom
-&nbsp;·&nbsp;
-17+ years of professional experience
-</p>
+<h3>Product Owner | Business Analyst | Digital Transformation | AI Strategy Consultant</h3>
 
 <a href="https://linkedin.com/in/prakaashkhaire"><img src="https://img.shields.io/badge/LinkedIn-Connect-2F5D50?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 &nbsp;
 <a href="mailto:prakaash.khaire@hotmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-47866B?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
+
+</div>
+
+---
+
+<div align="center">
+
+<a href="#about-me">👤 About</a>
+&nbsp;·&nbsp;
+<a href="#core-competencies">🧩 Competencies</a>
+&nbsp;·&nbsp;
+<a href="#featured-portfolio">📂 Portfolio</a>
+&nbsp;·&nbsp;
+<a href="#delivery-approach">🔗 Approach</a>
+&nbsp;·&nbsp;
+<a href="#technology-ecosystem">⚙️ Technology</a>
+&nbsp;·&nbsp;
+<a href="#education--certifications">🎓 Qualifications</a>
 
 </div>
 
