@@ -1,6 +1,8 @@
-
-
-<!-- Prakaash Khaire — Compact GitHub Profile V3.2 -->
+<!--
+============================================================
+Prakaash Khaire — GitHub Professional Portfolio V3.3
+============================================================
+-->
 
 <div align="center">
 
@@ -9,109 +11,129 @@
 <h1>Prakaash Khaire</h1>
 
 <h3>Product Owner | Business Analyst | Digital Transformation | AI Strategy Consultant</h3>
-
-
+<p>
+<a href="#about-me">About</a>
+&nbsp;·&nbsp;
+<a href="#featured-portfolio">Portfolio</a>
+&nbsp;·&nbsp;
+<a href="#core-competencies">Competencies</a>
+&nbsp;·&nbsp;
+<a href="#delivery-approach">Approach</a>
+&nbsp;·&nbsp;
+<a href="#technology-ecosystem">Technology</a>
+&nbsp;·&nbsp;
+<a href="#education--certifications">Qualifications</a>
+</p>
 
 </div>
 
----
+### Education & Certifications
 
 <div align="center">
 
-<a href="#about-me">👤 About</a>
-&nbsp;·&nbsp;
-<a href="#core-competencies">🧩 Competencies</a>
-&nbsp;·&nbsp;
-<a href="#featured-portfolio">📂 Portfolio</a>
-&nbsp;·&nbsp;
-<a href="#delivery-approach">🔗 Approach</a>
-&nbsp;·&nbsp;
-<a href="#technology-ecosystem">⚙️ Technology</a>
-&nbsp;·&nbsp;
-<a href="#education--certifications">🎓 Qualifications</a>
+<img src="./assets/professional-certifications.svg" width="100%" alt="Ph.D. in Cloud Computing (2021), Professional Scrum Product Owner I (PSPO I), Professional Scrum Product Owner AI Essentials (PSPO AIE), Certified Scrum Master (CSM)."/>
 
 </div>
 
----
-
 ## About Me
 
-<p align="Justify">I am a Product Owner and Business Analyst with **17+ years of professional experience** across enterprise software consulting, technology, operations and academia. I translate complex business needs into practical digital solutions through discovery, requirements, product delivery and continuous improvement. My experience includes enterprise SaaS, Environment, Health & Safety (EHS), Permit to Work (PTW/ePTW), risk and compliance, and engineering workflows, with a growing focus on governed agentic AI.</p>
+I am a Product Owner and Business Analyst with 17+ years of professional experience across software consulting, technology, operations and academia. I translate business needs into enterprise digital solutions through discovery, requirements engineering, product delivery and continuous improvement, with experience in EHS, Permit to Work, engineering systems and governed agentic AI.
+
+## Featured Portfolio
+
+<table width="100%">
+<tr>
+
+<td width="50%" valign="top">
+
+<a href="./portfolio/dora-tool.md">
+<img src="./assets/portfolio/dora-tab.svg" width="100%" alt="DORA Tool"/>
+</a>
+
+<b>Engineering Risk Assessment · DNV-RP-F107</b>
+
+<p>Product ownership, requirements engineering, spatial mapping and AI-assisted development for deterministic dropped object risk assessment.</p>
+
+<sub>● Working software; continued development and engineering validation.</sub>
+
+<p><a href="./portfolio/dora-tool.md"><b>View case study →</b></a></p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<a href="./portfolio/siddhanta-ai.md">
+<img src="./assets/portfolio/siddhanta-tab.svg" width="100%" alt="Siddhanta AI"/>
+</a>
+
+<b>Governed Agentic AI</b>
+
+<p>Designed a local-first AI architecture incorporating deterministic logic, controlled tool execution, authorisation and human approval for DORA.</p>
+
+<sub>● Integration and qualification in progress; not released for production use.</sub>
+
+<p><a href="./portfolio/siddhanta-ai.md"><b>View case study →</b></a></p>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+<a href="./portfolio/ehs-ptw.md">
+<img src="./assets/portfolio/ehs-ptw-tab.svg" width="100%" alt="EHS and Permit to Work"/>
+</a>
+
+<b>Enterprise Safety &amp; Operational Governance</b>
+
+<p>Translated operational requirements into configurable safety, compliance, incident management, CAPA and electronic permit workflows.</p>
+
+<sub>● Enterprise product delivery and consulting experience.</sub>
+
+<p><a href="./portfolio/ehs-ptw.md"><b>View case study →</b></a></p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<a href="./portfolio/hydraulic-demand.md">
+<img src="./assets/portfolio/hydraulic-tab.svg" width="100%" alt="Hydraulic Demand System"/>
+</a>
+
+<b>Fire Water Engineering</b>
+
+<p>Defined engineering requirements, functional modules and digital workflows for fire water demand analysis and protection strategy management.</p>
+
+<sub>● Engineering platform development; AI drawing intelligence concept.</sub>
+
+<p><a href="./portfolio/hydraulic-demand.md"><b>View case study →</b></a></p>
+
+</td>
+
+</tr>
+</table>
+
+<sub>Portfolio case studies describe functional scope and personal contributions without disclosing confidential client information, proprietary implementation details or engineering formulas.</sub>
 
 ## Core Competencies
 
 | Product Ownership | Business Analysis | Digital Transformation & AI | Enterprise Solutions |
 |:---|:---|:---|:---|
-| Product Roadmaps | Requirements Engineering | Process Modernisation | Enterprise SaaS |
-| Backlog Prioritisation | BPMN & Workflow Design | Workflow Automation | EHS & PTW |
-| Agile & Stakeholder Delivery | User Stories & UAT | AI Strategy & Governance | Risk & Compliance |
-| Product Lifecycle | Gap Analysis | Agentic AI & RAG | Engineering Systems |
-
-## Featured Portfolio
-
-<table>
-<tr>
-<td width="40%" valign="middle">
-<a href="./portfolio/dora-tool.md"><img src="./assets/portfolio/dora-tab.svg" width="100%" alt="Read the DORA Tool case study" /></a>
-</td>
-<td width="60%" valign="middle">
-<b>Engineering risk assessment · DNV-RP-F107</b><br>
-Product ownership, requirements, spatial mapping and AI-assisted development for deterministic dropped object risk assessment.<br>
-<sub>Working software; continued development and engineering validation.</sub><br>
-<a href="./portfolio/dora-tool.md">View case study →</a>
-</td>
-</tr>
-<tr>
-<td valign="middle">
-<a href="./portfolio/siddhanta-ai.md"><img src="./assets/portfolio/siddhanta-tab.svg" width="100%" alt="Read the Siddhanta AI case study" /></a>
-</td>
-<td valign="middle">
-<b>Governed Agentic AI</b><br>
-Local-first AI architecture combining deterministic logic, controlled tool execution, authorisation and human approval. Initial integration focuses on DORA.<br>
-<sub>Integration and qualification in progress; not released for production use.</sub><br>
-<a href="./portfolio/siddhanta-ai.md">View case study →</a>
-</td>
-</tr>
-<tr>
-<td valign="middle">
-<a href="./portfolio/ehs-ptw.md"><img src="./assets/portfolio/ehs-ptw-tab.svg" width="100%" alt="Read the EHS and PTW case study" /></a>
-</td>
-<td valign="middle">
-<b>Enterprise safety and operational governance</b><br>
-Product ownership and business analysis for configurable safety, compliance, incident management, CAPA and electronic permit workflows.<br>
-<a href="./portfolio/ehs-ptw.md">View case study →</a>
-</td>
-</tr>
-<tr>
-<td valign="middle">
-<a href="./portfolio/hydraulic-demand.md"><img src="./assets/portfolio/hydraulic-tab.svg" width="100%" alt="Read the Hydraulic Demand case study" /></a>
-</td>
-<td valign="middle">
-<b>Fire water engineering</b><br>
-Engineering requirements, digital workflows and functional modules for fire water demand analysis, including AI-assisted drawing intelligence concepts.<br>
-<a href="./portfolio/hydraulic-demand.md">View case study →</a>
-</td>
-</tr>
-</table>
-
-<sub>Case studies describe functional scope and personal contribution without exposing confidential client information, engineering formulas or proprietary implementation details.</sub>
+| Product Strategy & Roadmaps | Requirements Engineering | Process Modernisation | Enterprise SaaS |
+| Backlog & Agile Delivery | BPMN · User Stories · UAT | Automation · Agentic AI · RAG | EHS · PTW · Risk · Engineering |
 
 ## Delivery Approach
 
-[Explore my Delivery Assurance Model →](./portfolio/delivery-assurance.md) — applying bow-tie reasoning to requirements traceability, operational discovery, deterministic logic and structured UAT.
+[**Delivery Assurance Model →**](./portfolio/delivery-assurance.md)
+
+Applying bow-tie methodology to requirements traceability, operational discovery, deterministic logic, governance and structured UAT.
 
 ## Technology Ecosystem
 
 <div align="center">
 
-<img src="./assets/technology-ecosystem.svg" width="100%" alt="Product and analysis: Azure DevOps, Jira, Confluence, Miro, SQL, Excel, Power BI. Technical: Python, FastAPI, React, TypeScript, PostgreSQL, Azure, Docker, Git and GitHub." />
-
-</div>
-
-## Education & Certifications
-
-<div align="center">
-
-<img src="./assets/professional-certifications.svg" width="100%" alt="Ph.D. in Cloud Computing (2021), Professional Scrum Product Owner I (PSPO I), Professional Scrum Product Owner AI Essentials (PSPO AIE), Certified Scrum Master (CSM)." />
+<img src="./assets/technology-ecosystem.svg" width="100%" alt="Product and analysis: Azure DevOps, Confluence, Miro, SQL, Excel, Power BI. Technical: Python, FastAPI, React, TypeScript, PostgreSQL, Azure, Docker, Git and GitHub."/>
 
 </div>
