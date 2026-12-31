@@ -11,18 +11,18 @@ Prakaash Khaire — GitHub Professional Portfolio V3.3
 <h1>Prakaash Khaire</h1>
 
 <h3>Product Owner | Business Analyst | Digital Transformation | AI Strategy Consultant</h3>
-<p>
-<a href="#about-me">About</a>
-&nbsp;·&nbsp;
-<a href="#featured-portfolio">Portfolio</a>
-&nbsp;·&nbsp;
-<a href="#core-competencies">Competencies</a>
-&nbsp;·&nbsp;
-<a href="#delivery-approach">Approach</a>
-&nbsp;·&nbsp;
-<a href="#technology-ecosystem">Technology</a>
-&nbsp;·&nbsp;
-<a href="#education--certifications">Qualifications</a>
+<p align="center">
+<a href="#about-me"><img src="https://img.shields.io/badge/About%20Me-2F5D50?style=flat" alt="About Me"/></a>
+&nbsp;
+<a href="#featured-portfolio"><img src="https://img.shields.io/badge/Portfolio-2F5D50?style=flat" alt="Portfolio"/></a>
+&nbsp;
+<a href="#core-competencies"><img src="https://img.shields.io/badge/Competencies-2F5D50?style=flat" alt="Competencies"/></a>
+&nbsp;
+<a href="#delivery-approach"><img src="https://img.shields.io/badge/Approach-2F5D50?style=flat" alt="Approach"/></a>
+&nbsp;
+<a href="#technology-ecosystem"><img src="https://img.shields.io/badge/Technology-2F5D50?style=flat" alt="Technology"/></a>
+&nbsp;
+<a href="#education--certifications"><img src="https://img.shields.io/badge/Qualifications-2F5D50?style=flat" alt="Qualifications"/></a>
 </p>
 
 </div>
@@ -135,12 +135,8 @@ Applying bow-tie methodology to requirements traceability, operational discovery
 
 <div align="center">
 
-## Technology Ecosystem
-
-<div align="center">
-
 <img src="./assets/technology-ecosystem.svg" width="100%" alt="Product and business analysis: Azure DevOps, Miro, SQL, Excel and Power BI. Technical ecosystem: Python, FastAPI, React, TypeScript, PostgreSQL, Azure, Docker, Git and GitHub."/>
 
 </div>
 
-</div>
+
