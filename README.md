@@ -27,31 +27,14 @@ Prakaash Khaire — GitHub Professional Portfolio V3.3
 
 </div>
 
-### Education & Certifications
+## Education & Certifications
 
-<div align="center">
-
-<img src="./assets/credentials/phd.svg"
-     width="24%"
-     alt="Ph.D. in Cloud Computing, 2021"
-     title="Ph.D. in Cloud Computing — Sri Satya Sai University of Technology and Medical Sciences (2021)"/>
-
-<img src="./assets/credentials/pspo-i.svg"
-     width="24%"
-     alt="Professional Scrum Product Owner I"
-     title="Professional Scrum Product Owner I — Scrum.org"/>
-
-<img src="./assets/credentials/pspo-aie.svg"
-     width="24%"
-     alt="Professional Scrum Product Owner – AI Essentials"
-     title="Professional Scrum Product Owner – AI Essentials — Scrum.org"/>
-
-<img src="./assets/credentials/csm.svg"
-     width="24%"
-     alt="Certified Scrum Master"
-     title="Certified Scrum Master — Scrum Alliance"/>
-
-</div>
+<p align="center">
+<img src="./assets/credentials/phd.svg" width="24%" alt="Ph.D. in Cloud Computing (2021)" title="Ph.D. in Cloud Computing — Sri Satya Sai University of Technology and Medical Sciences (2021)"/>
+<img src="./assets/credentials/pspo-i.svg" width="24%" alt="Professional Scrum Product Owner I" title="Professional Scrum Product Owner I — Scrum.org"/>
+<img src="./assets/credentials/pspo-aie.svg" width="24%" alt="Professional Scrum Product Owner AI Essentials" title="Professional Scrum Product Owner – AI Essentials — Scrum.org"/>
+<img src="./assets/credentials/csm.svg" width="24%" alt="Certified Scrum Master" title="Certified Scrum Master — Scrum Alliance"/>
+</p>
 
 ## About Me
 
