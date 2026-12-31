@@ -36,7 +36,7 @@
 
 ## About Me
 
-I am a Product Owner and Business Analyst with **17+ years of professional experience** across enterprise software consulting, technology, operations and academia. I translate complex business needs into practical digital solutions through discovery, requirements, product delivery and continuous improvement. My experience includes enterprise SaaS, Environment, Health & Safety (EHS), Permit to Work (PTW/ePTW), risk and compliance, and engineering workflows, with a growing focus on governed agentic AI.
+<p align="Justify">I am a Product Owner and Business Analyst with **17+ years of professional experience** across enterprise software consulting, technology, operations and academia. I translate complex business needs into practical digital solutions through discovery, requirements, product delivery and continuous improvement. My experience includes enterprise SaaS, Environment, Health & Safety (EHS), Permit to Work (PTW/ePTW), risk and compliance, and engineering workflows, with a growing focus on governed agentic AI.</p>
 
 ## Core Competencies
 
