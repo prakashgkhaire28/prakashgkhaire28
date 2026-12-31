@@ -31,7 +31,25 @@ Prakaash Khaire — GitHub Professional Portfolio V3.3
 
 <div align="center">
 
-<img src="./assets/professional-certifications.svg" width="100%" alt="Ph.D. in Cloud Computing (2021), Professional Scrum Product Owner I (PSPO I), Professional Scrum Product Owner AI Essentials (PSPO AIE), Certified Scrum Master (CSM)."/>
+<img src="./assets/credentials/phd.svg"
+     width="24%"
+     alt="Ph.D. in Cloud Computing, 2021"
+     title="Ph.D. in Cloud Computing — Sri Satya Sai University of Technology and Medical Sciences (2021)"/>
+
+<img src="./assets/credentials/pspo-i.svg"
+     width="24%"
+     alt="Professional Scrum Product Owner I"
+     title="Professional Scrum Product Owner I — Scrum.org"/>
+
+<img src="./assets/credentials/pspo-aie.svg"
+     width="24%"
+     alt="Professional Scrum Product Owner – AI Essentials"
+     title="Professional Scrum Product Owner – AI Essentials — Scrum.org"/>
+
+<img src="./assets/credentials/csm.svg"
+     width="24%"
+     alt="Certified Scrum Master"
+     title="Certified Scrum Master — Scrum Alliance"/>
 
 </div>
 
@@ -134,6 +152,12 @@ Applying bow-tie methodology to requirements traceability, operational discovery
 
 <div align="center">
 
-<img src="./assets/technology-ecosystem.svg" width="100%" alt="Product and analysis: Azure DevOps, Confluence, Miro, SQL, Excel, Power BI. Technical: Python, FastAPI, React, TypeScript, PostgreSQL, Azure, Docker, Git and GitHub."/>
+## Technology Ecosystem
+
+<div align="center">
+
+<img src="./assets/technology-ecosystem.svg" width="100%" alt="Product and business analysis: Azure DevOps, Miro, SQL, Excel and Power BI. Technical ecosystem: Python, FastAPI, React, TypeScript, PostgreSQL, Azure, Docker, Git and GitHub."/>
+
+</div>
 
 </div>
