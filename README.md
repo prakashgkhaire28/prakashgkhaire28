@@ -10,9 +10,7 @@
 
 <h3>Product Owner | Business Analyst | Digital Transformation | AI Strategy Consultant</h3>
 
-<a href="https://linkedin.com/in/prakaashkhaire"><img src="https://img.shields.io/badge/LinkedIn-Connect-2F5D50?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-&nbsp;
-<a href="mailto:prakaash.khaire@hotmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-47866B?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
+
 
 </div>
 
